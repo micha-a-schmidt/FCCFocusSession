@@ -15,6 +15,7 @@
   ),
 )
 
+#let mbold(x)= text(weight:"bold",x)
 #let full-slide(body,page:1) = slide(
   title: none,
   config: config-page(header: none, 
@@ -304,10 +305,10 @@ sciteA("Li, Qian, MS, Yuan","2402.14232"))
 // #full-slide("assets/26-AIP-FCC-ee.pdf",page:1)  
 == QCD at FCC-ee
 #grid(columns: (34%, 66%), gutter: 10pt,
-  [Though *QCD* is not the driving force for FCC-ee, it is crucial for a huge range of studies.
+  [Though #text(rgb("#B22222"))[QCD] is not the driving force for FCC-ee, it is crucial for a huge range of studies.
 #v(1em)
 
-  *▸ 70–80% of H, Z, W decays* have fully hadronic final states!
+  #text(rgb("#B22222"))[▸ 70–80% of H, Z, W decays] have fully hadronic final states!
 #v(1em)
 
   #box(image("assets/AU.png",width:1cm)) TH $arrow.l.r$ PH $arrow.l.r$ EXP connections? ],
@@ -316,14 +317,14 @@ sciteA("Li, Qian, MS, Yuan","2402.14232"))
 // #full-slide("assets/26-AIP-FCC-ee.pdf",page:2)  
 
 == Some Main Aspects of QCD at FCC-ee
-// #set enum(spacing: 13pt)
-+ *Precise $alpha_s$ determination:* needed to accurately & precisely predict all SM cross sections & decay rates (Higgs, top, EWPOs, …)
+ #set enum(spacing: 35pt)
++ #text(rgb("#B22222"),weight:"bold")[Precise $alpha_s$ determination:] needed to accurately & precisely predict all SM cross sections & decay rates #text(luma(100))[(Higgs, top, EWPOs, …)]
 
-+ *Higher-order ($N^n$LO, $N^n$LL) calculations (+ MC realisations!):* crucial to gain precise control over hadronic final states & jets
++ #text(rgb("#B22222"),weight:"bold")[Higher-order ($"N"^n$LO, $"N"^n$LL) calculations (+ MC realisations!):] crucial to gain precise control over hadronic final states & jets
 
-+ *Heavy/light quark & gluon separation:* key for multiple SM measurements (flavour tagging — incl ML methodologies — substructure, Higgs Yukawas, …) + BSM searches ($X → j j$, …)
++ #text(rgb("#B22222"),weight:"bold")[Heavy/light quark & gluon separation:] key for multiple SM measurements #text(luma(100))[(flavour tagging — incl ML methodologies — substructure, Higgs Yukawas, …)] + BSM searches ($X → j j$, …)
 
-+ *Non-perturbative QCD (fragmentation, colour reconnection, …):* impacts hadronic final states: $e^+ e^- arrow.r W W, t overline(t)$ ($arrow.r$ jets), $m_W$, $m_"top"$
++ #text(rgb("#B22222"))[#text(weight:"bold")[Non-perturbative QCD] (fragmentation, colour reconnection, …):]\ impacts hadronic final states: $e^+ e^- arrow.r W W, t overline(t)$ ($arrow.r$ jets), $m_W$, $m_"top"$
 
 
 // #full-slide("assets/26-AIP-FCC-ee.pdf",page:3)  
@@ -333,16 +334,16 @@ sciteA("Li, Qian, MS, Yuan","2402.14232"))
 // #grid(columns: (70%, 30%), gutter: 5pt,
   // [
 #v(-0.6cm)
-    *Recent example:* #text(fill: red)[hot strings that cool down] #h(2em) #box(width:10cm,baseline:horizon,text(size: 10pt, fill: blue)[Berges, Floerchinger, Venugopalan (2018): Dynamics of entanglement in expanding quantum fields; Hunt-Smith, PS (2020): String fragmentation with a time-dependent tension])
+    #text(weight:"bold")[Recent example:] #text(fill: rgb("#B22222"))[hot strings that cool down] #h(2em) #box(width:10cm,baseline:horizon,text(size: 10pt, fill: blue)[Berges, Floerchinger, Venugopalan (2018): Dynamics of entanglement in expanding quantum fields; Hunt-Smith, PS (2020): String fragmentation with a time-dependent tension])
 // )
 
 #text(fill: blue, weight: "bold")[Early string breaks ➤ more violent] than later string breaks
 
-#text(fill: blue, weight: "bold")[➤ Higher $p_T$ & more strange] (PhD project of J. Abidi: thermal & excited strings)
+#text(fill: blue, weight: "bold")[➤ Higher $p_T$ & more strange] #text(luma(100))[(PhD project of  #text(weight:"bold",black)[J. Abidi]:  thermal & excited strings)]
 #grid(columns: (53%, 47%), gutter: 10pt, align:top,
   image("assets/string-diagram2.png", width: 96%),
   [#set text(17pt)
-  *Oct 2026:* Showed this to some people \@ MIT (*IAIFI, ee Alliance*):
+  #text(weight:"bold")[Oct 2026:] Showed this to some people \@ MIT (#text(weight:"bold")[IAIFI, ee Alliance]):
 
   P. Harris, A. Novak, S. Rothman, Y. Zhao
 
@@ -352,7 +353,7 @@ sciteA("Li, Qian, MS, Yuan","2402.14232"))
   #set align(center)
   #set text(17pt)
   #set par(spacing: 5mm)
-  #text(fill: red, weight: "bold")[Great prospects for TH/EXP interplay!] \
+  #text(fill: rgb("#B22222"), weight: "bold")[Great prospects for TH/EXP interplay!] \
   Proposals for new measurements ➤ archived $e^+ e^-$ data ➤ projections to FCC-ee!],image("assets/ee-logo.png", width: 100%)))
 
 #place(bottom+center,dy:-2.5cm,dx:-2cm,text(15pt)[#set par(spacing:5mm) 
@@ -366,23 +367,23 @@ $])
 == Some points for discussion?
 // #set text(size: 15pt)
 // #set list(spacing: 4pt)
-- *Jet Flavour Tagging*
-  - #text(red)[Central \@ FCC-ee] + strong connections with LHC & precision QCD phenomenology.
+- #text(weight:"bold")[Jet Flavour Tagging]
+  - #text(rgb("#B22222"))[Central \@ FCC-ee] + strong connections with LHC & precision QCD phenomenology.
   - E.g.: Quark/gluon discrimination (and — related — ML training on pure samples).
   - $H arrow.r g g \/ s s \/ c c$ & strange tagging, jet substructure (perturbative & hadrochemistry), …
 
-- *B Physics (& $tau$ physics?)*
+- #text(weight:"bold")[B Physics (& $tau$ physics?)]
   - B-hadron fractions at Tera-Z; Opposite-side B tagging
   - Connections with Belle II $arrow.l.r$ LHC $arrow.l.r$ MC Modelling (Pythia, EvtGen, …)
 
-- *Fragmentation from Belle II continuum to the Z pole (+ archival LEP data)*
+- #text(weight:"bold")[Fragmentation from Belle II continuum to the Z pole] #text(rgb("#B22222"))[(+ archival LEP data)]
   - $arrow.l.r$ Precision hadronic physics & measurements, effects of colour reconnections, …
 
-- *BSM searches:* neutrino mass mechanism, long-lived particle searches, ...
+- #text(weight:"bold")[BSM searches:] neutrino mass mechanism, long-lived particle searches, ...
 
-- *Higgs physics:* uncover mechanism of fermion mass generation, ...
+- #text(weight:"bold")[Higgs physics:] uncover mechanism of fermion mass generation, ...
 
-- *Other theory / pheno connections?* (Not intended to be exhaustive!)
+- #text(weight:"bold")[Other theory / pheno connections? (Not intended to be exhaustive!)]
   - E.g.: Lattice $arrow.l.r$ MCs; #h(0.5em) QCD $arrow.l.r$ string theory; #h(0.5em) Amplitudes; #h(0.5em) Conformal EECs $arrow.l.r$ pQCD
 
 #v(1fr)
